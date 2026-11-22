@@ -1,0 +1,13 @@
+location,weather_point,latitude,longitude,grid_latitude,grid_longitude,elevation_m,source,downloaded_on
+ASK,Asker,59.83,10.43,59.75,10.5,111.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+BAR,Baerum,59.93,10.5,60.0,10.5,95.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+BAR_2,Baerum,59.93,10.5,60.0,10.5,95.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+BER,Bergen,60.38,5.32,60.5,5.25,17.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+BOD,Bodo,67.27,14.4,67.25,14.5,13.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+KRO,Krokkleiva,60.05,10.32,60.0,10.25,354.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+OSL_1,Oslo,59.9,10.75,60.0,10.75,0.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+OSL_2,Oslo,59.9,10.75,60.0,10.75,0.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+OSL_S,Oslo,59.9,10.75,60.0,10.75,0.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+OSL_T,Oslo,59.9,10.75,60.0,10.75,0.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+TRO,Trondheim,63.44,10.42,63.5,10.5,4.0,"Open-Meteo historical weather API, model ERA5",2026-11-01
+TRO_R,Trondheim,63.44,10.42,63.5,10.5,4.0,"Open-Meteo historical weather API, model ERA5",2026-11-01

@@ -1,0 +1,3 @@
+model,single sessions: absolute error / actual (%),nightly totals: absolute error / actual (%),all energy: (predicted − actual) / actual (%)
+LightGBM,40.30060519056057,16.36300990889337,1.1718897036065359
+User median,42.19184327907791,18.376947113935735,-5.440260906910485

@@ -1,0 +1,5 @@
+model,feature_set,params,at_grid_edge,best_cv_score_diagnostic,seconds
+lightgbm,all features,"{""learning_rate"": 0.1, ""min_child_samples"": 300, ""n_estimators"": 300, ""num_leaves"": 4}",n_estimators = 300; learning_rate = 0.1,5.047275916201415,87.9
+random_forest,all features,"{""max_features"": 1.0, ""min_samples_leaf"": 20}",max_features = 1.0,5.114751669535142,248.9
+ridge,all features,"{""alpha"": 1000.0}",,5.276298635079448,0.8
+lightgbm_context,context-only,"{""learning_rate"": 0.1, ""min_child_samples"": 20, ""n_estimators"": 100, ""num_leaves"": 31}",learning_rate = 0.1,7.810888948820773,44.5

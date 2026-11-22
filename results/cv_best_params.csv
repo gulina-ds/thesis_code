@@ -1,0 +1,16 @@
+model,outer_fold,alpha,min_child_samples,n_estimators,num_leaves,max_features,min_samples_leaf
+ridge,0,1000.0,,,,,
+ridge,1,1000.0,,,,,
+ridge,2,1000.0,,,,,
+ridge,3,1000.0,,,,,
+ridge,4,1000.0,,,,,
+lightgbm,0,,300.0,50.0,15.0,,
+lightgbm,1,,300.0,100.0,7.0,,
+lightgbm,2,,300.0,100.0,7.0,,
+lightgbm,3,,300.0,100.0,4.0,,
+lightgbm,4,,300.0,100.0,7.0,,
+random_forest,0,,,,,1.0,20.0
+random_forest,1,,,,,1.0,20.0
+random_forest,2,,,,,1.0,50.0
+random_forest,3,,,,,1.0,50.0
+random_forest,4,,,,,1.0,20.0

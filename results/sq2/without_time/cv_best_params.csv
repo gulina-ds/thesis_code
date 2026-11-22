@@ -1,0 +1,16 @@
+repeat,model,outer_fold,learning_rate,min_child_samples,n_estimators,num_leaves
+0,lightgbm,0,0.05,300,300,4
+0,lightgbm,1,0.1,300,100,4
+0,lightgbm,2,0.05,100,300,4
+0,lightgbm,3,0.1,300,100,7
+0,lightgbm,4,0.05,300,300,4
+1,lightgbm,0,0.05,300,300,4
+1,lightgbm,1,0.05,300,300,4
+1,lightgbm,2,0.1,100,100,7
+1,lightgbm,3,0.1,300,100,4
+1,lightgbm,4,0.1,100,100,7
+2,lightgbm,0,0.1,100,100,7
+2,lightgbm,1,0.05,300,300,4
+2,lightgbm,2,0.1,300,100,7
+2,lightgbm,3,0.1,300,100,7
+2,lightgbm,4,0.05,300,300,4

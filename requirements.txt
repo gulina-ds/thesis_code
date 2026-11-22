@@ -1,0 +1,9 @@
+# Sprint 1 (EDA), the weather download and the models (Sprint 3). Exact versions are pinned in Sprint 6.
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+requests>=2.28
+scikit-learn>=1.4
+lightgbm>=4.0
+scipy>=1.11
+jupyterlab
