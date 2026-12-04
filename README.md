@@ -44,7 +44,7 @@ Download the file from Zenodo and put it in `data/raw/`. Datasets 2–4 of the s
 The results were produced with Python 3.12.4 on macOS (an Anaconda installation), on a laptop with 8 CPU cores.
 
 ```bash
-git clone <repository URL>
+git clone https://github.com/gulina-ds/thesis_code.git
 cd thesis_code
 conda create -n thesis python=3.12 -y
 conda activate thesis
